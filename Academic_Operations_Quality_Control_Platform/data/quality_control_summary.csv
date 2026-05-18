@@ -1,0 +1,8 @@
+quality_check,record_count
+Duplicate Student IDs,2
+Missing Term Codes,21
+Invalid Term Codes,26
+Missing Program Codes,23
+Missing Advisor Assignment,31
+Unknown Enrollment Status,23
+Zero Credit Hours,22
